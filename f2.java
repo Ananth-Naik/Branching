@@ -1,2 +1,2 @@
 Second file is created
-g
+This is updted
